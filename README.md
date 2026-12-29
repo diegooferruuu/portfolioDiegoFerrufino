@@ -39,6 +39,13 @@ npm run build:ssr
 npm run serve:ssr
 ```
 
+## 🚀 Deploy
+The site is served as static files by an nginx container on my own server, behind Caddy (HTTPS).
+Build and publish (pushing to GitHub does not update the site):
+```bash
+./deploy/deploy.sh
+```
+
 ## 🌐 Demo
 
 Check out the site: [diegoferrufino.dev](https://www.diegoferrufino.dev/)

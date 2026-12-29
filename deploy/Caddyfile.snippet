@@ -1,0 +1,10 @@
+
+# Portafolio de Diego (~/portfolio).
+diegoferrufino.dev {
+	redir https://www.diegoferrufino.dev{uri} permanent
+}
+
+www.diegoferrufino.dev {
+	encode zstd gzip
+	reverse_proxy portfolio-web:80
+}

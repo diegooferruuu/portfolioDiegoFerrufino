@@ -1,0 +1,25 @@
+# Lives in ~/portfolio on the server. Uploaded by deploy/deploy.sh.
+name: portfolio
+
+services:
+  # On a shared network the service name is also a DNS name, so keep it unique.
+  portfolio-web:
+    image: nginx:1.28-alpine
+    volumes:
+      - ./site:/srv/portfolio:ro
+      # Mounted as a folder: a single-file mount goes stale when rsync replaces the file.
+      - ./nginx:/etc/nginx/conf.d:ro
+    networks: [caddy]
+    # Not public. Only for checking the site from the server itself.
+    ports: ['127.0.0.1:18490:80']
+    mem_limit: 64m
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options: { max-size: 5m, max-file: '2' }
+
+networks:
+  # Network of the Caddy that owns ports 80/443 on this machine.
+  caddy:
+    external: true
+    name: alertas-beta_default
