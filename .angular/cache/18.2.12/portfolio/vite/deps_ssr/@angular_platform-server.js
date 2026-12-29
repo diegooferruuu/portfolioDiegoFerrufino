@@ -5,11 +5,11 @@ import {
   DomRendererFactory2,
   EVENT_MANAGER_PLUGINS,
   EventManagerPlugin
-} from "./chunk-C2YXKOBH.js";
+} from "./chunk-HEIZ64AW.js";
 import {
   HTTP_ROOT_INTERCEPTOR_FNS,
   HttpClientModule
-} from "./chunk-XRLRFHKP.js";
+} from "./chunk-JFN2VTDE.js";
 import {
   DOCUMENT,
   NullViewportScroller,
@@ -19,7 +19,7 @@ import {
   XhrFactory,
   getDOM,
   setRootDomAdapter
-} from "./chunk-AJW2N2KR.js";
+} from "./chunk-2Y7F4HLK.js";
 import {
   ALLOW_MULTIPLE_PLATFORMS,
   ANIMATION_MODULE_TYPE,
@@ -50,6 +50,7 @@ import {
   inject,
   makeEnvironmentProviders,
   platformCore,
+  require_cjs,
   setClassMetadata,
   setDocument,
   whenStable,
@@ -57,12 +58,8 @@ import {
   ɵɵdefineInjector,
   ɵɵdefineNgModule,
   ɵɵinject
-} from "./chunk-N427ZPVW.js";
-import {
-  require_cjs
-} from "./chunk-5IW5ZEPE.js";
-import "./chunk-UOPINYA3.js";
-import "./chunk-RPWZ4CMX.js";
+} from "./chunk-XGQE27FZ.js";
+import "./chunk-7GF5BRHJ.js";
 import {
   __async,
   __objRest,

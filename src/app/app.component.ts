@@ -37,11 +37,11 @@ export class AppComponent implements OnInit {
 
     // Set default SEO meta tags
     this.seoService.updateMetaTags({
-      title: 'Diego Ferrufino | Full-Stack Developer |Full Stack Developer | Portfolio',
-      description: 'Experienced Full-Stack Developer specializing in Angular, .NET, TypeScript, and modern web technologies. View my portfolio showcasing scalable web applications, API development, and innovative solutions.',
-      url: 'https://portfolio-diego-ferrufino.vercel.app/',
-      image: 'https://portfolio-diego-ferrufino.vercel.app/assets/logo.jpg',
-      keywords: 'Diego Ferrufino, Full-Stack Developer, Angular Developer, .NET Developer, TypeScript Expert, Web Development, JavaScript, Node.js, Software Engineer, Frontend Developer, Backend Developer, Portfolio'
+      title: 'Diego Ferrufino | Full-Stack Developer & AI Engineer',
+      description: 'Full-stack developer and AI engineer from Cochabamba, Bolivia. I build scalable web applications, REST APIs, multi-tenant SaaS platforms and AI-powered automation with Angular, React, .NET, Spring Boot and Python.',
+      url: 'https://www.diegoferrufino.dev/',
+      image: 'https://www.diegoferrufino.dev/assets/logo.jpg',
+      keywords: 'Diego Ferrufino, Full-Stack Developer, AI Engineer, Angular, React, .NET, Spring Boot, Python, TypeScript, Software Engineer, Bolivia, Cochabamba, Portfolio'
     });
 
     // Ensure canonical URL is set for current page

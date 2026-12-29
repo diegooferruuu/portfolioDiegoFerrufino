@@ -13,9 +13,10 @@ export const routes: Routes = [
     component: HomeComponent,
     canActivate: [UrlNormalizationGuard],
     data: {
-      title: 'Diego Ferrufino | Full-Stack Developer |Full Stack Developer | Portfolio',
-      description: 'Experienced Full-Stack Developer specializing in Angular, .NET, TypeScript, and modern web technologies. View my portfolio showcasing scalable web applications, API development, and innovative solutions.',
-      keywords: 'Diego Ferrufino, Full-Stack Developer, Angular Developer, .NET Developer, TypeScript Expert, Web Development, JavaScript, Node.js, Software Engineer, Frontend Developer, Backend Developer, Portfolio'}
+      title: 'Home',
+      description: 'Full-stack developer and AI engineer from Cochabamba, Bolivia. I build scalable web applications, REST APIs, multi-tenant SaaS platforms and AI-powered automation with Angular, React, .NET, Spring Boot and Python.',
+      keywords: 'Diego Ferrufino, Full-Stack Developer, AI Engineer, Angular, React, .NET, Spring Boot, Python, TypeScript, Software Engineer, Bolivia, Cochabamba, Portfolio'
+    }
   },
   {
     path: 'about',
@@ -23,7 +24,7 @@ export const routes: Routes = [
     canActivate: [UrlNormalizationGuard],
     data: {
       title: 'About Me',
-      description: 'Learn about Diego Ferrufino, a passionate Full-Stack Developer with expertise in Angular, .NET, and modern web technologies.',
+      description: 'Get to know Diego Ferrufino, a full-stack developer and AI engineer from Cochabamba, Bolivia.',
       keywords: 'About Diego Ferrufino, Full-Stack Developer Background, Angular Developer Profile, .NET Developer Experience'
     }
   },
@@ -33,7 +34,7 @@ export const routes: Routes = [
     canActivate: [UrlNormalizationGuard],
     data: {
       title: 'Experience',
-      description: 'Explore Diego Ferrufino\'s professional experience as a Full-Stack Developer. View detailed work history, technical skills, and career achievements.',
+      description: 'Diego Ferrufino\'s work history and technical skills as a full-stack developer and AI engineer.',
       keywords: 'Diego Ferrufino Experience, Full-Stack Developer Career, Angular Developer Jobs, .NET Developer Experience, Web Development Skills'
     }
   },
@@ -43,7 +44,7 @@ export const routes: Routes = [
     canActivate: [UrlNormalizationGuard],
     data: {
       title: 'Projects',
-      description: 'Explore Diego Ferrufino\'s portfolio of innovative web applications and software projects. View detailed case studies of Angular, .NET, and full-stack development work.',
+      description: 'Projects by Diego Ferrufino: the Ferretería América website, an invoicing system, e-commerce platforms and more.',
       keywords: 'Diego Ferrufino Projects, Full-Stack Developer Portfolio, Angular Projects, .NET Applications, Web Development Portfolio'
     }
   },
@@ -63,7 +64,7 @@ export const routes: Routes = [
     canActivate: [UrlNormalizationGuard],
     data: {
       title: 'Resume',
-      description: 'Download or view Diego Ferrufino\'s professional resume. Comprehensive overview of skills, experience, and achievements as a Full-Stack Developer.',
+      description: 'Download Diego Ferrufino\'s resume: skills, experience and projects as a full-stack developer and AI engineer.',
       keywords: 'Diego Ferrufino Resume, Full-Stack Developer CV, Angular Developer Resume, .NET Developer CV, Web Developer Resume Download'
     }
   },

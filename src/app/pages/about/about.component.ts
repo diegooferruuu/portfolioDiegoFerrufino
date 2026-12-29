@@ -18,8 +18,8 @@ export class AboutComponent implements OnInit {
   ngOnInit(): void {
     this.seoService.updateMetaTags({
       title: 'About Me – Diego Ferrufino',
-      description: 'Learn about Diego Ferrufino, a passionate Full-Stack Developer with expertise in Angular, .NET, and modern web technologies. Discover my journey, skills, and professional background.',
-      url: 'https://portfolio-diego-ferrufino.vercel.app/about',
+      description: 'Get to know Diego Ferrufino, a full-stack developer and AI engineer from Cochabamba, Bolivia, and the kind of software he builds.',
+      url: 'https://www.diegoferrufino.dev/about',
       keywords: 'About Diego Ferrufino, Full-Stack Developer Background, Angular Developer Profile, .NET Developer Experience, Web Developer Skills'
     });
   }

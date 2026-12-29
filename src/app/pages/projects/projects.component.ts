@@ -18,9 +18,9 @@ export class ProjectsComponent implements OnInit {
   ngOnInit(): void {
     this.seoService.updateMetaTags({
       title: 'Projects – Diego Ferrufino',
-      description: 'Explore Diego Ferrufino\'s portfolio of innovative web applications and software projects. View detailed case studies of Angular, .NET, and full-stack development work.',
-      url: 'https://portfolio-diego-ferrufino.vercel.app/projects',
-      keywords: 'Darshan Bhuva Projects, Full-Stack Developer Portfolio, Angular Projects, .NET Applications, Web Development Portfolio, Software Development Projects'
+      description: 'Projects by Diego Ferrufino: the Ferretería América website, an invoicing system, e-commerce platforms and AI tools.',
+      url: 'https://www.diegoferrufino.dev/projects',
+      keywords: 'Diego Ferrufino Projects, Full-Stack Developer Portfolio, Angular Projects, .NET Applications, Web Development Portfolio, Software Development Projects'
     });
   }
 }

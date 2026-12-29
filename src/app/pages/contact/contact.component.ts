@@ -19,7 +19,7 @@ export class ContactComponent implements OnInit {
     this.seoService.updateMetaTags({
       title: 'Contact – Diego Ferrufino',
       description: 'Get in touch with Diego Ferrufino for collaboration opportunities, project inquiries, or professional discussions. Contact a skilled Full-Stack Developer specializing in Angular and .NET.',
-      url: 'https://portfolio-diego-ferrufino.vercel.app/contact',
+      url: 'https://www.diegoferrufino.dev/contact',
       keywords: 'Contact Diego Ferrufino, Hire Full-Stack Developer, Angular Developer Contact, .NET Developer Hire, Web Development Services, Project Collaboration'
     });
   }

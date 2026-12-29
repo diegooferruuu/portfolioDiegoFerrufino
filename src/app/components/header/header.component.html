@@ -4,8 +4,8 @@
       <div class="flex justify-between items-center min-h-20">
         <div class="flex items-center">
           <a routerLink="/" class="text-xl font-bold text-green-400 hover:text-green-300 transition-colors"
-            aria-label="Darshan Bhuva - Home">
-            <img src="/assets/logo.png" alt="Darshan Bhuva Logo" class="h-8 w-8" />
+            aria-label="Diego Ferrufino - Home">
+            <img src="/assets/logo.png" alt="Diego Ferrufino logo" class="h-8 w-8" />
           </a>
         </div>
 
@@ -80,9 +80,9 @@
           (click)="toggleMenu()" role="menuitem" [attr.aria-current]="isRouteActive('/projects') ? 'page' : null">
           Projects
         </a>
-        <a routerLink="/contact" routerLinkActive="active"
+        <a href="mailto:dferrufinoc@gmail.com"
           class="block py-3 xs:py-3.5 px-3 xs:px-4 text-white hover:text-green-400 hover:bg-gray-800 transition-all duration-200 focus:outline-2 focus:outline-offset-2 focus:outline-green-400 rounded min-h-touch"
-          (click)="toggleMenu()" role="menuitem" [attr.aria-current]="isRouteActive('/contact') ? 'page' : null">
+          (click)="toggleMenu()" role="menuitem">
           Contact
         </a>
         <div class="pt-3 xs:pt-4">

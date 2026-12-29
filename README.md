@@ -41,7 +41,7 @@ npm run serve:ssr
 
 ## 🌐 Demo
 
-Check out the site: [portfolio-diego-ferrufino.vercel.app](portfolio-diego-ferrufino.vercel.app/)
+Check out the site: [diegoferrufino.dev](https://www.diegoferrufino.dev/)
 
 ## 📧 Contact
 

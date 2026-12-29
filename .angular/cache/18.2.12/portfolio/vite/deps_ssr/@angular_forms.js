@@ -1,7 +1,7 @@
 import { createRequire } from 'module';const require = createRequire(import.meta.url);
 import {
   getDOM
-} from "./chunk-AJW2N2KR.js";
+} from "./chunk-2Y7F4HLK.js";
 import {
   ChangeDetectorRef,
   Directive,
@@ -27,6 +27,7 @@ import {
   inject,
   isPromise,
   isSubscribable,
+  require_cjs,
   setClassMetadata,
   signal,
   untracked,
@@ -42,14 +43,10 @@ import {
   ɵɵdirectiveInject,
   ɵɵgetInheritedFactory,
   ɵɵlistener
-} from "./chunk-N427ZPVW.js";
-import {
-  require_cjs
-} from "./chunk-5IW5ZEPE.js";
+} from "./chunk-XGQE27FZ.js";
 import {
   require_operators
-} from "./chunk-UOPINYA3.js";
-import "./chunk-RPWZ4CMX.js";
+} from "./chunk-7GF5BRHJ.js";
 import {
   __spreadProps,
   __spreadValues,

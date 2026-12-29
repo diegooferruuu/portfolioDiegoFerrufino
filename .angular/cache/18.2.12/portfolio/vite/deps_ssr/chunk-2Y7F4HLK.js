@@ -1,3 +1,4 @@
+import { createRequire } from 'module';const require = createRequire(import.meta.url);
 import {
   ApplicationRef,
   Attribute,
@@ -58,12 +59,12 @@ import {
   ɵɵinject,
   ɵɵinjectAttribute,
   ɵɵstyleProp
-} from "./chunk-IA4NAOPR.js";
+} from "./chunk-XGQE27FZ.js";
 import {
   __async,
   __spreadProps,
   __spreadValues
-} from "./chunk-YMUMNVK5.js";
+} from "./chunk-NQ4HTGF6.js";
 
 // node_modules/@angular/common/fesm2022/common.mjs
 var _DOM = null;
@@ -5113,4 +5114,4 @@ export {
    * License: MIT
    *)
 */
-//# sourceMappingURL=chunk-A4UCKGWO.js.map
+//# sourceMappingURL=chunk-2Y7F4HLK.js.map

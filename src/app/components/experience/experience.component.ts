@@ -23,9 +23,9 @@ export class ExperienceComponent {
       startDate: 'January 2026',
       endDate: 'Present',
       achievements: [
-        'Designed and developed an AI Data Ingestion Agent to automate complex workflows and improve efficiency',
-        'Utilized advanced analysis tools to audit and process over 200 technical reports, improving data accuracy',
-        'Collaborated on backend architecture to ensure system scalability and efficiency'
+        'Designed and built an AI data-ingestion agent that automates complex, previously manual workflows',
+        'Audited and processed more than 200 technical reports with analysis tooling, improving data accuracy',
+        'Contributed to the backend architecture to keep the platform scalable and efficient'
       ]
     },
     {
@@ -35,19 +35,19 @@ export class ExperienceComponent {
       startDate: '2025',
       endDate: 'Present',
       achievements: [
-        'Engineered automated sales agents and decision-support systems using LLMs',
-        'Developed multi-tenant WhatsApp agents for customer engagement, focusing on high availability and seamless integration'
+        'Built LLM-powered sales agents and decision-support systems for small and medium businesses',
+        'Developed multi-tenant WhatsApp agents for customer service, designed for high availability and easy integration'
       ]
     },
     {
       position: 'Tech & Network Lead',
-      company: 'Ferreteria America',
+      company: 'Ferretería América',
       companyUrl: '',
       startDate: '2025',
       endDate: '2026',
       achievements: [
-        'Led the end-to-end design and deployment of the corporate web platform',
-        'Managed network infrastructure and routing for multiple branch locations, ensuring 99.9% uptime'
+        'Led the design, development and launch of the company\'s official website',
+        'Managed network infrastructure and routing across multiple branch locations, maintaining 99.9% uptime'
       ]
     }
   ];

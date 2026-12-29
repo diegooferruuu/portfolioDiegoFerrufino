@@ -19,8 +19,8 @@ export class ExperienceComponent implements OnInit {
   ngOnInit(): void {
     this.seoService.updateMetaTags({
       title: 'Experience – Diego Ferrufino',
-      description: 'Explore Diego Ferrufino\'s professional experience as a Full-Stack Developer. View detailed work history, technical skills, and career achievements in Angular, .NET, and web development.',
-      url: 'https://portfolio-diego-ferrufino.vercel.app/experience',
+      description: 'Diego Ferrufino\'s work history and technical skills as a full-stack developer and AI engineer, from Datax S.R.L. to independent AI projects.',
+      url: 'https://www.diegoferrufino.dev/experience',
       keywords: 'Diego Ferrufino Experience, Full-Stack Developer Career, Angular Developer Jobs, .NET Developer Experience, Web Development Skills, Professional Background'
     });
   }
