@@ -9,6 +9,13 @@ interface Experience {
   achievements: string[];
 }
 
+interface Education {
+  degree: string;
+  school: string;
+  dates: string;
+  detail?: string;
+}
+
 @Component({
   selector: 'app-experience',
   standalone: true,
@@ -17,38 +24,56 @@ interface Experience {
 export class ExperienceComponent {
   experiences: Experience[] = [
     {
-      position: 'Software Developer',
-      company: 'Datax S.R.L.',
-      companyUrl: 'https://datax.com.bo',
-      startDate: 'January 2026',
-      endDate: 'Present',
-      achievements: [
-        'Designed and built an AI data-ingestion agent that automates complex, previously manual workflows',
-        'Audited and processed more than 200 technical reports with analysis tooling, improving data accuracy',
-        'Contributed to the backend architecture to keep the platform scalable and efficient'
-      ]
-    },
-    {
-      position: 'AI Developer',
+      position: 'Full-Stack & AI Developer',
       company: 'Independent Projects',
       companyUrl: '',
       startDate: '2025',
       endDate: 'Present',
       achievements: [
-        'Built LLM-powered sales agents and decision-support systems for small and medium businesses',
-        'Developed multi-tenant WhatsApp agents for customer service, designed for high availability and easy integration'
+        'Lead and develop private software projects, from requirements to deployment',
+        'Prototyped LLM-powered sales agents and multi-tenant WhatsApp customer service agents for a client'
       ]
     },
     {
       position: 'Tech & Network Lead',
       company: 'Ferretería América',
-      companyUrl: '',
+      companyUrl: 'https://ferreteriaamerica.com',
+      // TODO: confirm the start year (the CV says 2024).
       startDate: '2025',
-      endDate: '2026',
+      endDate: 'Present',
       achievements: [
         'Led the design, development and launch of the company\'s official website',
-        'Managed network infrastructure and routing across multiple branch locations, maintaining 99.9% uptime'
+        'Developed the company\'s electronic invoicing system, in production for more than six months',
+        'Managed network infrastructure and routing across multiple branch locations'
+      ]
+    },
+    {
+      position: 'Software Developer Intern',
+      company: 'Datax S.R.L.',
+      companyUrl: 'https://datax.com.bo',
+      startDate: 'January 2026',
+      endDate: 'June 2026',
+      achievements: [
+        'Designed and built an AI data-ingestion agent that automates previously manual workflows',
+        'Audited and processed technical reports with analysis tooling',
+        'Contributed to the backend architecture of the platform'
       ]
     }
   ];
+
+  education: Education[] = [
+    {
+      degree: 'B.S. in Systems Engineering',
+      school: 'Universidad Católica Boliviana (UCB)',
+      dates: '2022 - 2026',
+      detail: 'Coursework completed in June 2026. Degree expected in April 2027. Degree project: a mobile early-warning app for missing-person cases.'
+    },
+    {
+      degree: 'High School Diploma',
+      school: 'Colegio Alemán Federico Froebel',
+      dates: '2007 - 2021'
+    }
+  ];
+
+  languages = ['Spanish (native)', 'English (advanced)', 'German (A2)'];
 }

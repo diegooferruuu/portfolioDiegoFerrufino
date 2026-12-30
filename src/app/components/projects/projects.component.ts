@@ -41,26 +41,32 @@ export class ProjectsComponent {
     },
     {
       title: 'Invoicing & Billing System',
-      tagline: 'Business web app · Interactive demo',
+      tagline: 'Electronic invoicing · In production',
       description: [
-        'Web application for issuing invoices, managing customers and products, and keeping a complete sales history.',
-        'Includes a reporting dashboard so business owners can follow revenue and pending payments at a glance.'
+        'Built for Ferretería América to issue digitally signed electronic invoices through SIAT, Bolivia\'s national tax platform.',
+        'Brings products, branches, customers, quotes and sales together. The company has used it for more than six months.'
       ],
-      // TODO: confirm the exact stack used for this system.
-      techStack: ['Angular', '.NET', 'SQL Server', 'REST API'],
-      image: '/assets/invoicing-system.webp',
-      link: {
-        label: 'Try the demo',
-        // TODO: add the public demo URL once the test environment is live.
-        url: ''
-      }
+      techStack: ['React', 'NestJS', 'TypeScript', 'PostgreSQL', 'SOAP', 'Docker'],
+      image: '/assets/invoicing-system.webp'
+    },
+    {
+      title: 'Alerta Temprana',
+      tagline: 'Degree project · Early warning for missing persons',
+      description: [
+        'Mobile app that alerts people near the place where a missing person was last seen. Designed and developed single-handedly as a Systems Engineering degree project.',
+        'Each report is backed by a sworn statement signed on the phone, and alerts expire on their own or can be withdrawn by the reported person.',
+        'Validated with 629 automated tests, usability sessions with ten participants and a field test in which only the phones inside the alert area were notified.'
+      ],
+      techStack: ['React Native', 'Expo', 'NestJS', 'PostgreSQL', 'PostGIS'],
+      image: '/assets/alerta-temprana.webp'
     },
     {
       title: 'Recognizer',
-      tagline: 'Computer vision web app · Live demo',
+      tagline: 'Computer vision · University project',
       description: [
         'Measures elbow and knee angles in real time from a webcam or a video file, and counts squat and biceps curl repetitions.',
-        'Pose detection runs entirely in the browser, so the video never leaves the device. Sessions export to Excel and CSV.'
+        'Pose detection runs entirely in the browser, so the video never leaves the device. Sessions export to Excel and CSV.',
+        'Started as a university project for a university magazine and was later rebuilt as a web app.'
       ],
       techStack: ['React', 'TypeScript', 'MediaPipe', 'Computer Vision', 'Docker'],
       image: '/assets/recognizer.webp',
