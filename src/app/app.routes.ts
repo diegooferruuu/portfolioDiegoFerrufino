@@ -44,7 +44,7 @@ export const routes: Routes = [
     canActivate: [UrlNormalizationGuard],
     data: {
       title: 'Projects',
-      description: 'Projects by Diego Ferrufino: the Ferretería América website, an invoicing system, e-commerce platforms and more.',
+      description: 'Projects by Diego Ferrufino: the Ferretería América website, an invoicing system, a computer vision app, e-commerce platforms and more.',
       keywords: 'Diego Ferrufino Projects, Full-Stack Developer Portfolio, Angular Projects, .NET Applications, Web Development Portfolio'
     }
   },

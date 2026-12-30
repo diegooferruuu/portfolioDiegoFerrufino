@@ -56,6 +56,20 @@ export class ProjectsComponent {
       }
     },
     {
+      title: 'Recognizer',
+      tagline: 'Computer vision web app · Live demo',
+      description: [
+        'Measures elbow and knee angles in real time from a webcam or a video file, and counts squat and biceps curl repetitions.',
+        'Pose detection runs entirely in the browser, so the video never leaves the device. Sessions export to Excel and CSV.'
+      ],
+      techStack: ['React', 'TypeScript', 'MediaPipe', 'Computer Vision', 'Docker'],
+      image: '/assets/recognizer.webp',
+      link: {
+        label: 'Try it live',
+        url: 'https://recognizer.diegoferrufino.dev'
+      }
+    },
+    {
       title: 'ENCUADRADOS · E-commerce & CRM',
       tagline: 'Online store with customer management',
       description: [
