@@ -9,13 +9,6 @@ interface Experience {
   achievements: string[];
 }
 
-interface Education {
-  degree: string;
-  school: string;
-  dates: string;
-  detail?: string;
-}
-
 @Component({
   selector: 'app-experience',
   standalone: true,
@@ -60,20 +53,4 @@ export class ExperienceComponent {
       ]
     }
   ];
-
-  education: Education[] = [
-    {
-      degree: 'B.S. in Systems Engineering',
-      school: 'Universidad Católica Boliviana (UCB)',
-      dates: '2022 - 2026',
-      detail: 'Coursework completed in June 2026. Degree expected in April 2027. Degree project: a mobile early-warning app for missing-person cases.'
-    },
-    {
-      degree: 'High School Diploma',
-      school: 'Colegio Alemán Federico Froebel',
-      dates: '2007 - 2021'
-    }
-  ];
-
-  languages = ['Spanish (native)', 'English (advanced)', 'German (A2)'];
 }

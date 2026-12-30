@@ -1,9 +1,9 @@
 import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
+import { RouterModule } from '@angular/router';
 
 interface ProjectLink {
   label: string;
-  /** Leave empty to show the link as "coming soon". */
   url: string;
 }
 
@@ -13,17 +13,52 @@ interface Project {
   description: string[];
   techStack: string[];
   image: string;
+  /** Page of this site that explains the project in depth. */
+  detailsRoute?: string;
   link?: ProjectLink;
+}
+
+interface OtherProject {
+  title: string;
+  description: string;
+  techStack: string[];
 }
 
 @Component({
   selector: 'app-projects',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, RouterModule],
   templateUrl: './projects.component.html'
 })
 export class ProjectsComponent {
   projects: Project[] = [
+    {
+      title: 'Alerta Temprana',
+      tagline: 'Degree project · Early warning for missing persons',
+      description: [
+        'Mobile app that alerts people near the place where a missing person was last seen. Designed and developed single-handedly as a Systems Engineering degree project.',
+        'Each report is backed by a sworn statement signed on the phone, and alerts expire on their own or can be withdrawn by the reported person.',
+        'Validated with 629 automated tests, usability sessions with ten participants and a field test in which only the phones inside the alert area were notified.',
+        'Academic project, not an official emergency service.'
+      ],
+      techStack: ['React Native', 'Expo', 'NestJS', 'PostgreSQL', 'PostGIS'],
+      image: '/assets/alerta-temprana.webp',
+      detailsRoute: '/projects/alerta-temprana',
+      link: {
+        label: 'View on Google Play',
+        url: 'https://play.google.com/store/apps/details?id=download.alertatemprana'
+      }
+    },
+    {
+      title: 'Invoicing & Billing System',
+      tagline: 'Electronic invoicing · In production',
+      description: [
+        'Built for Ferretería América to issue digitally signed electronic invoices through SIAT, Bolivia\'s national tax platform.',
+        'Brings products, branches, customers, quotes and sales together. The company has used it for more than six months.'
+      ],
+      techStack: ['React', 'NestJS', 'TypeScript', 'PostgreSQL', 'SOAP', 'Docker'],
+      image: '/assets/invoicing-system.webp'
+    },
     {
       title: 'Ferretería América',
       tagline: 'Corporate website · Live in production',
@@ -40,32 +75,6 @@ export class ProjectsComponent {
       }
     },
     {
-      title: 'Invoicing & Billing System',
-      tagline: 'Electronic invoicing · In production',
-      description: [
-        'Built for Ferretería América to issue digitally signed electronic invoices through SIAT, Bolivia\'s national tax platform.',
-        'Brings products, branches, customers, quotes and sales together. The company has used it for more than six months.'
-      ],
-      techStack: ['React', 'NestJS', 'TypeScript', 'PostgreSQL', 'SOAP', 'Docker'],
-      image: '/assets/invoicing-system.webp'
-    },
-    {
-      title: 'Alerta Temprana',
-      tagline: 'Degree project · Early warning for missing persons',
-      description: [
-        'Mobile app that alerts people near the place where a missing person was last seen. Designed and developed single-handedly as a Systems Engineering degree project.',
-        'Each report is backed by a sworn statement signed on the phone, and alerts expire on their own or can be withdrawn by the reported person.',
-        'Validated with 629 automated tests, usability sessions with ten participants and a field test in which only the phones inside the alert area were notified.',
-        'Academic project, not an official emergency service.'
-      ],
-      techStack: ['React Native', 'Expo', 'NestJS', 'PostgreSQL', 'PostGIS'],
-      image: '/assets/alerta-temprana.webp',
-      link: {
-        label: 'View on Google Play',
-        url: 'https://play.google.com/store/apps/details?id=download.alertatemprana'
-      }
-    },
-    {
       title: 'Recognizer',
       tagline: 'Computer vision · University project',
       description: [
@@ -79,26 +88,19 @@ export class ProjectsComponent {
         label: 'Try it live',
         url: 'https://recognizer.diegoferrufino.dev'
       }
-    },
+    }
+  ];
+
+  otherProjects: OtherProject[] = [
     {
       title: 'ENCUADRADOS · E-commerce & CRM',
-      tagline: 'Online store with customer management',
-      description: [
-        'Full online sales platform with WhatsApp integration that notifies customers about their orders in real time.',
-        'Analytics dashboard to track business KPIs and manage customer relationships in one place.'
-      ],
-      techStack: ['React', 'Node.js', 'WhatsApp API', 'MongoDB', 'AWS'],
-      image: '/assets/encuadrados.webp'
+      description: 'Online store that keeps customers informed about their orders through WhatsApp, with a dashboard to follow sales.',
+      techStack: ['React', 'Node.js', 'WhatsApp API', 'MongoDB', 'AWS']
     },
     {
       title: 'Bookstore Management System',
-      tagline: 'Microservices inventory platform',
-      description: [
-        'Inventory management system built on a microservices architecture, designed to scale each service independently.',
-        'Secure JWT-based authentication and a real-time dashboard for monitoring stock levels.'
-      ],
-      techStack: ['C#', '.NET', 'Razor Pages', 'JWT', 'SQL Server', 'Microservices'],
-      image: '/assets/bookstore-system.webp'
+      description: 'Inventory system built on microservices, with secure sign-in and a real-time view of stock levels.',
+      techStack: ['C#', '.NET', 'Razor Pages', 'JWT', 'SQL Server']
     }
   ];
 }

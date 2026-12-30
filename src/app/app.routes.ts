@@ -1,6 +1,8 @@
 import { Routes } from "@angular/router";
 import { HomeComponent } from "./components/home/home.component";
 import { AboutComponent } from "./pages/about/about.component";
+import { AlertaTempranaComponent } from "./pages/alerta-temprana/alerta-temprana.component";
+import { EducationComponent } from "./pages/education/education.component";
 import { ExperienceComponent } from "./pages/experience/experience.component";
 import { ProjectsComponent } from "./pages/projects/projects.component";
 // import { ContactComponent } from "./pages/contact/contact.component";
@@ -14,8 +16,8 @@ export const routes: Routes = [
     canActivate: [UrlNormalizationGuard],
     data: {
       title: 'Home',
-      description: 'Full-stack developer and AI engineer from Cochabamba, Bolivia. I build scalable web applications, REST APIs, multi-tenant SaaS platforms and AI-powered automation with Angular, React, .NET, Spring Boot and Python.',
-      keywords: 'Diego Ferrufino, Full-Stack Developer, AI Engineer, Angular, React, .NET, Spring Boot, Python, TypeScript, Software Engineer, Bolivia, Cochabamba, Portfolio'
+      description: 'Portfolio of Diego Ferrufino, who is completing a degree in Systems Engineering in Cochabamba, Bolivia. Author of Alerta Temprana, an early-warning app for missing-person cases.',
+      keywords: 'Diego Ferrufino, Systems Engineering, Alerta Temprana, Missing Persons App, Universidad Católica Boliviana, Software Engineering, Bolivia, Cochabamba, Portfolio'
     }
   },
   {
@@ -24,8 +26,18 @@ export const routes: Routes = [
     canActivate: [UrlNormalizationGuard],
     data: {
       title: 'About Me',
-      description: 'Get to know Diego Ferrufino, a full-stack developer and AI engineer from Cochabamba, Bolivia.',
+      description: 'Get to know Diego Ferrufino, a Systems Engineering degree candidate from Cochabamba, Bolivia.',
       keywords: 'About Diego Ferrufino, Full-Stack Developer Background, Angular Developer Profile, .NET Developer Experience'
+    }
+  },
+  {
+    path: 'education',
+    component: EducationComponent,
+    canActivate: [UrlNormalizationGuard],
+    data: {
+      title: 'Education',
+      description: 'Diego Ferrufino\'s studies in Systems Engineering at Universidad Católica Boliviana, his degree project and languages.',
+      keywords: 'Diego Ferrufino Education, Systems Engineering, Universidad Católica Boliviana, Degree Project'
     }
   },
   {
@@ -34,7 +46,7 @@ export const routes: Routes = [
     canActivate: [UrlNormalizationGuard],
     data: {
       title: 'Experience',
-      description: 'Diego Ferrufino\'s work history and technical skills as a full-stack developer and AI engineer.',
+      description: 'Diego Ferrufino\'s work experience and technical skills in software development.',
       keywords: 'Diego Ferrufino Experience, Full-Stack Developer Career, Angular Developer Jobs, .NET Developer Experience, Web Development Skills'
     }
   },
@@ -44,8 +56,18 @@ export const routes: Routes = [
     canActivate: [UrlNormalizationGuard],
     data: {
       title: 'Projects',
-      description: 'Projects by Diego Ferrufino: the Ferretería América website, an invoicing system, an early-warning app for missing persons, a computer vision app, e-commerce platforms and more.',
+      description: 'Projects by Diego Ferrufino: Alerta Temprana, an early-warning app for missing-person cases, an electronic invoicing system, a corporate website and a computer vision app.',
       keywords: 'Diego Ferrufino Projects, Full-Stack Developer Portfolio, Angular Projects, .NET Applications, Web Development Portfolio'
+    }
+  },
+  {
+    path: 'projects/alerta-temprana',
+    component: AlertaTempranaComponent,
+    canActivate: [UrlNormalizationGuard],
+    data: {
+      title: 'Alerta Temprana',
+      description: 'Alerta Temprana is a mobile app that alerts people near the place where a missing person was last seen. Degree project by Diego Ferrufino in Cochabamba, Bolivia.',
+      keywords: 'Alerta Temprana, Missing Persons, Early Warning, Mobile App, Geolocation, Cochabamba, Bolivia, Diego Ferrufino'
     }
   },
   // {
@@ -64,7 +86,7 @@ export const routes: Routes = [
     canActivate: [UrlNormalizationGuard],
     data: {
       title: 'Resume',
-      description: 'Download Diego Ferrufino\'s resume: skills, experience and projects as a full-stack developer and AI engineer.',
+      description: 'Background, skills and projects of Diego Ferrufino. Full CV available by email.',
       keywords: 'Diego Ferrufino Resume, Full-Stack Developer CV, Angular Developer Resume, .NET Developer CV, Web Developer Resume Download'
     }
   },

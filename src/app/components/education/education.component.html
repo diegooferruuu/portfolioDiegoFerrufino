@@ -1,0 +1,38 @@
+<section id="education" class="section-container">
+  <h2 class="section-title" data-aos="fade-up">Education</h2>
+
+  <div class="grid md:grid-cols-2 gap-x-10 gap-y-8 mb-10" data-aos="fade-up">
+    @for (item of education; track item.degree) {
+    <div>
+      <p class="text-sm font-mono text-green-400 mb-2">{{ item.dates }}</p>
+      <h3 class="text-xl font-semibold text-lightest-slate mb-1">{{ item.degree }}</h3>
+      <p class="font-semibold text-light-slate">{{ item.school }}</p>
+      @if (item.detail) {
+      <p class="text-slate mt-3">{{ item.detail }}</p>
+      }
+    </div>
+    }
+  </div>
+
+  <div class="p-5 sm:p-6 mb-10 rounded-lg bg-gray-800/40" data-aos="fade-up">
+    <p class="text-sm font-mono text-green-400 mb-2">Degree project</p>
+    <h3 class="text-xl font-semibold text-lightest-slate mb-2">Alerta Temprana</h3>
+    <p class="text-slate leading-relaxed mb-4 max-w-3xl">
+      A mobile app that alerts people near the place where a missing person was last seen. I designed, built and tested it
+      on my own, with 629 automated tests, ten participants in usability sessions and a field test.
+    </p>
+    <a routerLink="/projects/alerta-temprana"
+      class="inline-flex items-center min-h-touch font-semibold text-green-400 hover:text-green-300 underline underline-offset-4 transition-colors">
+      Read about the project
+    </a>
+  </div>
+
+  <div data-aos="fade-up">
+    <h3 class="text-xl font-semibold text-lightest-slate mb-3">Languages</h3>
+    <ul class="flex flex-wrap gap-x-10 gap-y-3">
+      @for (language of languages; track language.name) {
+      <li class="text-slate"><span class="font-semibold text-light-slate">{{ language.name }}</span> {{ language.level }}</li>
+      }
+    </ul>
+  </div>
+</section>

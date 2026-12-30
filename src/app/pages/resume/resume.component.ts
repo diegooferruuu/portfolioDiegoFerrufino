@@ -18,7 +18,7 @@ export class ResumeComponent implements OnInit {
   ngOnInit(): void {
     this.seoService.updateMetaTags({
       title: 'Resume – Diego Ferrufino',
-      description: 'Download Diego Ferrufino\'s resume: skills, experience and projects as a full-stack developer and AI engineer.',
+      description: 'Background, skills and projects of Diego Ferrufino. Full CV available by email.',
       url: 'https://www.diegoferrufino.dev/resume',
       keywords: 'Diego Ferrufino Resume, Full-Stack Developer CV, Angular Developer Resume, .NET Developer CV, Web Developer Resume Download'
     });

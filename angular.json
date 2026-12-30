@@ -50,8 +50,7 @@
               "src/assets",
               "src/manifest.json",
               "src/sitemap.xml",
-              "src/robots.txt",
-              "src/resume.pdf"
+              "src/robots.txt"
             ],
             "index": "src/index.html",
             "browser": "src/main.ts",

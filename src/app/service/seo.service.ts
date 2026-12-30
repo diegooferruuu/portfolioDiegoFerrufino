@@ -2,7 +2,7 @@ import { Injectable, Inject, PLATFORM_ID } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 import { Router, NavigationEnd, ActivatedRoute } from '@angular/router';
 import { filter, map } from 'rxjs/operators';
-import { isPlatformBrowser } from '@angular/common';
+import { DOCUMENT, isPlatformBrowser } from '@angular/common';
 
 export interface PageMetadata {
   title: string;
@@ -42,7 +42,8 @@ export class SeoService {
     private title: Title,
     private router: Router,
     private activatedRoute: ActivatedRoute,
-    @Inject(PLATFORM_ID) private platformId: Object
+    @Inject(PLATFORM_ID) private platformId: Object,
+    @Inject(DOCUMENT) private document: Document
   ) {
     this.initializeRouteListener();
   }
@@ -70,8 +71,8 @@ export class SeoService {
           const normalizedUrl = this.normalizeUrl(`${this.baseUrl}${url}`);
 
           this.updatePageMetadata({
-            title: routeData['title'] || 'Diego Ferrufino | Full-Stack Developer & AI Engineer',
-            description: routeData['description'] || 'Full-Stack Developer Portfolio',
+            title: routeData['title'] || 'Diego Ferrufino | Systems Engineering and Software Development',
+            description: routeData['description'] || 'Portfolio of Diego Ferrufino',
             keywords: routeData['keywords'],
             url: normalizedUrl,
             breadcrumbs: this.generateBreadcrumbs(url)
@@ -89,7 +90,7 @@ export class SeoService {
   updatePageMetadata(metadata: PageMetadata): void {
     // Format title with site name
     const formattedTitle = metadata.title === 'Home'
-      ? 'Diego Ferrufino | Full-Stack Developer & AI Engineer'
+      ? 'Diego Ferrufino | Systems Engineering and Software Development'
       : `${metadata.title} – ${this.siteName}`;
 
     // Update title
@@ -147,10 +148,12 @@ export class SeoService {
   private getPageNameFromSegment(segment: string): string {
     const pageNames: { [key: string]: string } = {
       'about': 'About Me',
+      'education': 'Education',
       'experience': 'Experience',
       'projects': 'Projects',
       'contact': 'Contact',
-      'resume': 'Resume'
+      'resume': 'Resume',
+      'alerta-temprana': 'Alerta Temprana'
     };
 
     return pageNames[segment] || segment.charAt(0).toUpperCase() + segment.slice(1);
@@ -182,7 +185,7 @@ export class SeoService {
    */
   updateTitle(title: string): void {
     const formattedTitle = title === 'Home'
-      ? 'Diego Ferrufino | Full-Stack Developer & AI Engineer'
+      ? 'Diego Ferrufino | Systems Engineering and Software Development'
       : `${title} – ${this.siteName}`;
     this.title.setTitle(formattedTitle);
   }
@@ -232,21 +235,17 @@ export class SeoService {
    * Update canonical URL with proper normalization
    */
   updateCanonicalUrl(url: string): void {
-    if (!isPlatformBrowser(this.platformId)) {
-      return; // Skip DOM manipulation on server
-    }
-
     // Normalize URL to ensure consistency
     const normalizedUrl = this.normalizeUrl(url);
 
-    const canonical = document.querySelector('link[rel="canonical"]');
+    const canonical = this.document.querySelector('link[rel="canonical"]');
     if (canonical) {
       canonical.setAttribute('href', normalizedUrl);
     } else {
-      const link = document.createElement('link');
+      const link = this.document.createElement('link');
       link.setAttribute('rel', 'canonical');
       link.setAttribute('href', normalizedUrl);
-      document.head.appendChild(link);
+      this.document.head.appendChild(link);
     }
   }
 
@@ -350,7 +349,7 @@ export class SeoService {
     const breadcrumbs = this.generateBreadcrumbs(route);
 
     this.updatePageMetadata({
-      title: metadata.title || 'Diego Ferrufino | Full-Stack Developer & AI Engineer',
+      title: metadata.title || 'Diego Ferrufino | Systems Engineering and Software Development',
       description: metadata.description || 'Full-Stack Developer Portfolio',
       url: fullUrl,
       keywords: metadata.keywords,

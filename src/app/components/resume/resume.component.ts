@@ -1,19 +1,12 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { RouterModule } from '@angular/router';
-import { GoogleAnalyticsService } from '../../service/google-analytics.service';
 
+// The PDF download is hidden while the CV is being rewritten. To bring it back,
+// replace src/resume.pdf, add it to "assets" in angular.json and link it here.
 @Component({
   selector: 'app-resume',
   standalone: true,
-  imports: [CommonModule, RouterModule],
+  imports: [RouterModule],
   templateUrl: './resume.component.html',
 })
-export class ResumeComponent {
-
-  constructor(private googleAnalyticsService: GoogleAnalyticsService) { }
-
-  trackResumeDownload(): void {
-    this.googleAnalyticsService.trackResumeDownload();
-  }
-}
+export class ResumeComponent { }

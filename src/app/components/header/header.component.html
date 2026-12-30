@@ -10,20 +10,22 @@
         </div>
 
         <!-- Desktop Menu -->
-        <div class="hidden md:flex items-center space-x-8" role="menubar">
+        <div class="hidden md:flex items-center space-x-5 lg:space-x-8" role="menubar">
           <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" class="nav-link" data-aos="fade-down" data-aos-delay="100" role="menuitem" [attr.aria-current]="isRouteActive('/') ? 'page' : null"><span
               class="text-green-400 mr-1" aria-hidden="true"></span>Home</a>
           <a routerLink="/about" routerLinkActive="active" class="nav-link" data-aos="fade-down" data-aos-delay="150" role="menuitem" [attr.aria-current]="isRouteActive('/about') ? 'page' : null"><span
               class="text-green-400 mr-1" aria-hidden="true"></span>About</a>
+          <a routerLink="/education" routerLinkActive="active" class="nav-link" data-aos="fade-down" data-aos-delay="175" role="menuitem" [attr.aria-current]="isRouteActive('/education') ? 'page' : null"><span
+              class="text-green-400 mr-1" aria-hidden="true"></span>Education</a>
           <a routerLink="/experience" routerLinkActive="active" class="nav-link" data-aos="fade-down" data-aos-delay="200" role="menuitem" [attr.aria-current]="isRouteActive('/experience') ? 'page' : null"><span
               class="text-green-400 mr-1" aria-hidden="true"></span>Experience</a>
           <a routerLink="/projects" routerLinkActive="active" class="nav-link" data-aos="fade-down" data-aos-delay="300" role="menuitem" [attr.aria-current]="isRouteActive('/projects') ? 'page' : null"><span
               class="text-green-400 mr-1" aria-hidden="true"></span>Projects</a>
           <!-- <a routerLink="/contact" routerLinkActive="active" class="nav-link" data-aos="fade-down" data-aos-delay="400" role="menuitem" [attr.aria-current]="isRouteActive('/contact') ? 'page' : null"><span
               class="text-green-400 mr-1" aria-hidden="true"></span>Contact</a> -->
-          <a routerLink="/resume" routerLinkActive="active"
+          <a href="mailto:dferrufinoc@gmail.com"
             class="px-6 py-3 bg-green-400 text-black font-semibold rounded-lg hover:bg-green-300 transition-all duration-200 shadow-lg hover:shadow-green-400/25 focus:outline-2 focus:outline-offset-2 focus:outline-green-400 inline-flex items-center justify-center min-h-touch"
-            data-aos="fade-down" data-aos-delay="500" role="menuitem" [attr.aria-current]="isRouteActive('/resume') ? 'page' : null">Resume</a>
+            data-aos="fade-down" data-aos-delay="500" role="menuitem">Contact</a>
         </div>
 
         <!-- Mobile Menu Button -->
@@ -70,6 +72,11 @@
           (click)="toggleMenu()" role="menuitem" [attr.aria-current]="isRouteActive('/about') ? 'page' : null">
           About
         </a>
+        <a routerLink="/education" routerLinkActive="active"
+          class="block py-3 xs:py-3.5 px-3 xs:px-4 text-white hover:text-green-400 hover:bg-gray-800 transition-all duration-200 focus:outline-2 focus:outline-offset-2 focus:outline-green-400 rounded min-h-touch"
+          (click)="toggleMenu()" role="menuitem" [attr.aria-current]="isRouteActive('/education') ? 'page' : null">
+          Education
+        </a>
         <a routerLink="/experience" routerLinkActive="active"
           class="block py-3 xs:py-3.5 px-3 xs:px-4 text-white hover:text-green-400 hover:bg-gray-800 transition-all duration-200 focus:outline-2 focus:outline-offset-2 focus:outline-green-400 rounded min-h-touch"
           (click)="toggleMenu()" role="menuitem" [attr.aria-current]="isRouteActive('/experience') ? 'page' : null">
@@ -80,16 +87,11 @@
           (click)="toggleMenu()" role="menuitem" [attr.aria-current]="isRouteActive('/projects') ? 'page' : null">
           Projects
         </a>
-        <a href="mailto:dferrufinoc@gmail.com"
-          class="block py-3 xs:py-3.5 px-3 xs:px-4 text-white hover:text-green-400 hover:bg-gray-800 transition-all duration-200 focus:outline-2 focus:outline-offset-2 focus:outline-green-400 rounded min-h-touch"
-          (click)="toggleMenu()" role="menuitem">
-          Contact
-        </a>
         <div class="pt-3 xs:pt-4">
-          <a routerLink="/resume" routerLinkActive="active"
+          <a href="mailto:dferrufinoc@gmail.com"
             class="block py-3 xs:py-3.5 px-3 xs:px-4 bg-green-400 text-black font-semibold rounded-lg hover:bg-green-300 transition-all duration-200 shadow-lg text-center focus:outline-2 focus:outline-offset-2 focus:outline-green-400 min-h-touch"
-            (click)="toggleMenu()" role="menuitem" [attr.aria-current]="isRouteActive('/resume') ? 'page' : null">
-            Resume
+            (click)="toggleMenu()" role="menuitem">
+            Contact
           </a>
         </div>
       </nav>
