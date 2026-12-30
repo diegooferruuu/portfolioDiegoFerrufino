@@ -55,10 +55,15 @@ export class ProjectsComponent {
       description: [
         'Mobile app that alerts people near the place where a missing person was last seen. Designed and developed single-handedly as a Systems Engineering degree project.',
         'Each report is backed by a sworn statement signed on the phone, and alerts expire on their own or can be withdrawn by the reported person.',
-        'Validated with 629 automated tests, usability sessions with ten participants and a field test in which only the phones inside the alert area were notified.'
+        'Validated with 629 automated tests, usability sessions with ten participants and a field test in which only the phones inside the alert area were notified.',
+        'Academic project, not an official emergency service.'
       ],
       techStack: ['React Native', 'Expo', 'NestJS', 'PostgreSQL', 'PostGIS'],
-      image: '/assets/alerta-temprana.webp'
+      image: '/assets/alerta-temprana.webp',
+      link: {
+        label: 'View on Google Play',
+        url: 'https://play.google.com/store/apps/details?id=download.alertatemprana'
+      }
     },
     {
       title: 'Recognizer',
